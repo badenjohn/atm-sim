@@ -1,0 +1,16 @@
+# .NET build and publish output
+[Bb]in/
+[Oo]bj/
+[Pp]ublish/
+[Tt]est[Rr]esults/
+
+# IDE and local settings
+.vs/
+.idea/
+*.user
+*.suo
+*.userprefs
+
+# OS metadata
+.DS_Store
+Thumbs.db
